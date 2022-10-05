@@ -1,5 +1,11 @@
 ## README
 # Welcome to Discord4MentalHealth
+### Purpose
+To incorporate aspects of mental well-being into discord usage. The following functionalities are up and running:
+
+**Journal Prompts**
+
+[insert screenshot]
 
 
 ### Basic install instructions
