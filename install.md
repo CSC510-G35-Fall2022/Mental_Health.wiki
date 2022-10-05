@@ -49,6 +49,9 @@ npm install discord.js
 npm install dotenv --save
 ```
 
+Run the main.js file
+
+
 
 For Style Checker (in local directory): 
 ```
@@ -67,5 +70,3 @@ npm install --save-dev jest
 npm run test_commands
 ```
 
-
-Run the main.js file
