@@ -18,19 +18,9 @@ The following functionalities are up and running:
 
 
 
+
+## Install instructions
 Please refer to [Install.md](https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/install.MD) for more in-depth instructions
-
-## Running the bot locally
-** How to get a token for a bot**
-Make a discord account if you don't have one already
-Visit Discord.com/Developers and sign-in
-Click on Applications
-
-
-## Set up for running and developing bot locally
-
-
-
 
 
 
@@ -40,4 +30,4 @@ Please read this [Contributing.md](https://github.com/CSC510-G35-Fall2022/Mental
 View our [project roadmap](https://github.com/orgs/CSC510-G35-Fall2022/projects/1) for features to work on.
 
 ## Future Roadmap
-<img src="https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/adding-more-tests/images/future-roadmap.png" width="300">
+Click [here](https://github.com/orgs/CSC510-G35-Fall2022/projects/1/views/1) for our roadmap
