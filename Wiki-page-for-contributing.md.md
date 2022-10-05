@@ -47,5 +47,4 @@ Used parts of https://github.com/atom/atom/blob/master/CONTRIBUTING.md
 -Enhancement #2
 
 
-## Future Roadmap
-![Future Roadmap](https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/adding-more-tests/images/future-roadmap.png)
+
