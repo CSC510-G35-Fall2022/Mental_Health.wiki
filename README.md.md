@@ -23,4 +23,4 @@ Please refer to [Install.md](https://github.com/CSC510-G35-Fall2022/Mental_Healt
 Please read this [Contributing.md](https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/contributing.MD)
 
 ## Future Roadmap
-<img src="https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/adding-more-tests/images/future-roadmap.png" width="100">
+<img src="https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/adding-more-tests/images/future-roadmap.png" width="300">
