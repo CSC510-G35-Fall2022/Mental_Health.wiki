@@ -39,5 +39,12 @@ CLIENT_ID='<paste the Bot's ID here>'
 ```
 
 
+```
+npm install discord.js
+```
+```
+npm i dotenv --save
+```
+
 
 Run the main.js file
