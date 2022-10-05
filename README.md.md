@@ -16,13 +16,7 @@ The following functionalities are up and running:
 
 **Support Animals Command**
 
-### Basic install instructions
-```
-npm install discord.js
-```
-```
-npm i dotenv --save
-```
+
 
 Please refer to [Install.md](https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/install.MD) for more in-depth instructions
 
