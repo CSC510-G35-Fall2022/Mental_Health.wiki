@@ -1,7 +1,9 @@
 ## README
 
-<img src="https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/images/Pink%20Abstract%20Handwritten%20Logo.png">
-# Welcome to Discord4MentalHealth
+<img src="https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/images/Pink%20Abstract%20Handwritten%20Logo.png" width=10>
+
+
+# Welcome to MeHe - A Discord bot for Mental Health
 ### Purpose
 To incorporate aspects of mental well-being into discord usage. The following functionalities are up and running:
 
