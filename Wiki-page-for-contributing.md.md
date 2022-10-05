@@ -19,7 +19,9 @@ These are the following steps for reporting a bug:
 - Check the current list of bugs to see if it is already reported.
 - Determine exactly how to cause the bug and verify it is reproducible.
 - [Current Bug List](#bug-list)  
-Fill out this google form: [Bug form](https://docs.google.com/forms/d/e/1FAIpQLScx8jQOhSAXE9-7SDUehAhvrApX6_j2DFTUnyr5c4HlGUGPrA/viewform?usp=sf_link)
+
+Fill out this <a href="https://docs.google.com/forms/d/e/1FAIpQLScx8jQOhSAXE9-7SDUehAhvrApX6_j2DFTUnyr5c4HlGUGPrA/viewform?usp=sf_link" target="_blank"> Google form for reporting bugs</a>
+<img src="https://user-images.githubusercontent.com/79175476/194143593-46589bb4-b983-4aee-9389-f30a7313a0f3.png"  width="20">
 
 ### Pull Requests
 - Follow the Styleguides
