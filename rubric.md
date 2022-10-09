@@ -71,4 +71,33 @@
 | Do you provide publicly-available instructions for deploying your software? | | |                                                                                          
 | Does your documentation list all third-party dependencies? | | |                                                                                          
 | Does your documentation list the version number for all third-party dependencies? | | |                                                                                          
-| Does your software list the web address, and licences for all third-party dependencies and say whether the dependencies are mandatory or optional? | | |                                                                                          
+| Does your software list the web address, and licences for all third-party dependencies and say whether the dependencies are mandatory or optional? | | |
+| Can you download dependencies using a dependency management tool or package manager | | |                                                                                          
+| Do you have tests that can be run after your software has been built or deployed to show whether the build or deployment has been successful | | |
+| Do you have an automated test suite for your software | | |
+| Do you have a framework to periodically run your tests on the latest version of the source code | | |
+| Do you use continuous integration, automatically running tests whenever changes are made to your source code | | |
+| Are you test results publicly visible? | | |
+| Are all manually-run tests documented | | |
+| Does your project have resources that are regularly updated with information about your software | | |
+| Does your website state how many projects and users are associated with your project | | |
+| Do you provide success stories on your website? | | |
+| Do you list your important partners and collaborators on your website? | | |
+| Do you list your project's publications on your website or link to a resource where these are available? | | |
+| Do you list third-party publications that refer to your software on your website or link to a resource where these are available? | | |
+| Can users subscribe to notifications to changes to your source code repository? | | |
+| If your software is developed as an open source project, do you have a governance model? | | |
+| Do you accept contributions from people who are not part of your project? | | |
+| Do you have a contributions policy? | | |
+| Is your contributions' policy publicly available? | | |
+| Do contributors keep the copyright/IP of their contributions? | | |
+| Does your website and documentation clearly state the copyright owners of your software and documentation? | | |
+| Does each of your source code files include a copyright statement? | | |
+| Does your website and documentation clearly state the license of your software? | | |
+| Is your software released under an open source license? | | |
+| Is your software released under an OSI-approved open-source license? | | |
+| Does each of your source code files include a license header? | | |
+| Do you have a recommended citation for your software? | | |
+| Does your website or documentation include a project roadmap? | | |
+| Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | | |
+| Do you make timely announcements of the deprecation of components, APIs, etc.? | | |
