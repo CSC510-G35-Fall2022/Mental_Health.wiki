@@ -47,7 +47,7 @@
 | If the software can be used as a library, package or service by other software, do the team provide comprehensive API documentation?                                                                           |   0    |
 | Did the team store the documentation under revision control with your source code?                                                                                                                             |   1    |
 | Did the team publish the release history e.g. release data, version numbers, key features of each release etc. on your web site or in the documentation?                                                       
-|  3     | [releases](https://github.com/CSC510-G35-Fall2022/Mental_Health/releases) |
+|  3     | [releases](https://github.com/CSC510-G35-Fall2022/Mental_Health/releases)
 | Does the software describe how a user can get help with using the software?                                                                                                                                    |   2    |
 | Does the website and documentation describe what support, if any, the team provide to users and developers?                                                                                                    |    0   |
 | Does the project have an e-mail address or forum that is solely for supporting users?                                                                                                                          |    0   |
