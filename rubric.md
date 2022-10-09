@@ -53,8 +53,7 @@
 | Are e-mails to the support e-mail address received by more than one person?                                                                                                                                    |   0    | None
 | Does the project have a ticketing system to manage bug reports and feature requests?                                                                                                                           |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed)
 | Is the project's ticketing system publicly visible to the users, so they can view bug reports and feature requests?                                                                                            |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed) 
-| Is your software's architecture and design modular?
-|       |  
+| Is your software's architecture and design modular? | 0 | ? |
 | Does your software use an accepted coding standard or convention?
 |      |
 | Does your software allow data to be imported and exported using open data formats?                                                                                           
