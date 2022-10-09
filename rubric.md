@@ -52,4 +52,42 @@
 | Does the project have an e-mail address or forum that is solely for supporting users?                                                                                                                          |    0   | None
 | Are e-mails to the support e-mail address received by more than one person?                                                                                                                                    |   0    | None
 | Does the project have a ticketing system to manage bug reports and feature requests?                                                                                                                           |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed)
-| Is the project's ticketing system publicly visible to the users, so they can view bug reports and feature requests?                                                                                            |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed) |
+| Is the project's ticketing system publicly visible to the users, so they can view bug reports and feature requests?                                                                                            |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed) 
+| Is your software's architecture and design modular?                                                                                        
+|       |
+| Does your software use an accepted coding standard or convention?                                                                                           
+|       |
+| Does your software allow data to be imported and exported using open data formats?                                                                                           
+|       |
+| Does your software allow communications using open communications protocols?                                                                                          
+|       |
+| Does your software allow communications using open communications protocols?                                                                                           
+|       |
+| Is your software cross-platform compatible?                                                                                           
+|       |
+| Does your software adhere to appropriate accessibility conventions or standards?                                                                                           
+|       |
+| Does your documentation adhere to appropriate accessibility conventions or standards                                                                                           
+|       |
+| Is your source code stored in a repository under revision control?                                                                                           
+|       |
+| Is each source code release a snapshot of repository?                                                                                           
+|       |
+| Are releases tagged in the repository?                                                                                          
+|       |
+| Is there a branch of the repository that is always stable?                                                                                           
+|       |
+| Do you back-up your repository?                                                                                           
+|       |
+| Do you provide publicly-available instructions for building your software from the source code?                                                                                           
+|       |
+| Can you build, or package your software using an automated tool?                                                                                           
+|       |
+| Do you provide publicly-available instructions for deploying your software?                                                                                           
+|       |
+| Does your documentation list all third-party dependencies?                                                                                           
+|       |
+| Does your documentation list the version number for all third-party dependencies?                                                                                           
+|       |
+| Does your software list the web address, and liences for all third-party dependencies and say whether the dependencies are mandatory or optional?                                                                                           
+|       |
