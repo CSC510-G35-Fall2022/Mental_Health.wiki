@@ -99,5 +99,5 @@
 | Does each of your source code files include a license header? | 0 |  No |
 | Do you have a recommended citation for your software? | 3 | CITATION.cff file |
 | Does your website or documentation include a project roadmap? | 3 | Yes in the projects tab |
-| Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | 0 | Not a funded project |
+| Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | 3 | Not a funded project |
 | Do you make timely announcements of the deprecation of components, APIs, etc.? | | |
