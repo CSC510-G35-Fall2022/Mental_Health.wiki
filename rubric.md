@@ -2,7 +2,7 @@
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|----------|
 | Video 1 | N/A | N/A |
 | Video 2 |      3       | see [README](https://github.com/CSC510-G35-Fall2022/Mental_Health/blob/main/README.md) under videos |
-| Workload is spread over the whole team (one team member is often Xtimes more productive than the others...but nevertheless, here is a track record that everyone is contributing a lot) |        1         |[contributors](https://github.com/CSC510-G35-Fall2022/Mental_Health/graphs/contributors)|
+| Workload is spread over the whole team (one team member is often Xtimes more productive than the others...but nevertheless, here is a track record that everyone is contributing a lot) |        2         |[contributors](https://github.com/CSC510-G35-Fall2022/Mental_Health/graphs/contributors)|
 | Number of commits                                                                                                                                                                       |         3        |[contributors](https://github.com/CSC510-G35-Fall2022/Mental_Health/graphs/contributors)|
 | Number of commits: by different people                                                                                                                                                  |         1        |[contributors](https://github.com/CSC510-G35-Fall2022/Mental_Health/graphs/contributors)|
 | Issues reports: there are many                                                                                                                                                          |         3        |[issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues)|
@@ -32,7 +32,7 @@
 | Short release cycles                                                                                                                                                                    |        3         |[releases](https://github.com/CSC510-G35-Fall2022/Mental_Health/releases)|
 | Does the website and documentation provide a clear, high-level overview of the software?                                                                                                                       |  3     | Yes
 | Does the website and documentation clearly describe the type of user who should use the software?                                                                                                              |  3     | [docs](https://csc510-g35-fall2022.github.io/Mental_Health/index.html)
-| Did the team publish case studies to show how the software has been used by team and others?                                                                                                                   |  0     | None
+| Did the team publish case studies to show how the software has been used by team and others?                                                                                                                   |  2     | In README.md
 | Is the name of the project/software unique?                                                                                                                                                                    |   3    | Yes MeHe is unique
 | Is the project/software name free from trademark violations?                                                                                                                                                   |   3    | Yes
 | Is the software available as a package that can be deployed without building it?                                                                                                                               |   0    | No, must run npm install locally
@@ -43,54 +43,53 @@
 | Does the documentation include a "quick start" guide, that provides a short overview of how to use the software with some basic examples of use?                                                               |   3    | [docs](https://csc510-g35-fall2022.github.io/Mental_Health/index.html)
 | If team has provided more extensive documentation, does this provide clear, step-by-step instructions on how to deploy and use the software?                                                                   |   3    | [install](https://github.com/CSC510-G35-Fall2022/csc510-g35-hw2/blob/main/INSTALL.md), [docs](https://csc510-g35-fall2022.github.io/Mental_Health/index.html)
 | Did the team provide a comprehensive guide to all the software’s commands, functions and options?                                                                                                              |    3   | Yes
-| Did the team provide troubleshooting information that describes the symptoms and step-by-step solutions for problems and error messages?                                                                       |   0    | None
-| If the software can be used as a library, package or service by other software, do the team provide comprehensive API documentation?                                                                           |   N/A    | Not being used as a package for other software
+| Did the team provide troubleshooting information that describes the symptoms and step-by-step solutions for problems and error messages?                                                                       |   2    | See INSTALL.md
+| If the software can be used as a library, package or service by other software, do the team provide comprehensive API documentation?                                                                           |   3    | Not being used as a package for other software
 | Did the team store the documentation under revision control with your source code?                                                                                                                             |   3    | In the docs folder
 | Did the team publish the release history e.g. release data, version numbers, key features of each release etc. on your web site or in the documentation? |  3     | [releases](https://github.com/CSC510-G35-Fall2022/Mental_Health/releases)
 | Does the software describe how a user can get help with using the software?                                                                                                                                    |   3    | Help Slash Command
 | Does the website and documentation describe what support, if any, the team provide to users and developers?                                                                                                    |    3   | [docs](https://csc510-g35-fall2022.github.io/Mental_Health/index.html)
-| Does the project have an e-mail address or forum that is solely for supporting users?                                                                                                                          |    0   | None
-| Are e-mails to the support e-mail address received by more than one person?                                                                                                                                    |   0    | None
+| Does the project have an e-mail address or forum that is solely for supporting users?                                                                                                                          |    3   | Google form in Contributing.md
+| Are e-mails to the support e-mail address received by more than one person?                                                                                                                                    |   3    | Results are sent to Google shared drive from Contributing.md
 | Does the project have a ticketing system to manage bug reports and feature requests?                                                                                                                           |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed)
 | Is the project's ticketing system publicly visible to the users, so they can view bug reports and feature requests?                                                                                            |   3    | [issues](https://github.com/CSC510-G35-Fall2022/Mental_Health/issues?q=is%3Aissue+is%3Aclosed) 
-| Is your software's architecture and design modular? | 0 | ? |
-| Does your software use an accepted coding standard or convention? | | |
-| Does your software allow data to be imported and exported using open data formats? | | |                                                                                        
-| Does your software allow communications using open communications protocols? | | |                                                                                    
-| Does your software allow communications using open communications protocols? | | |                                                                                          
-| Is your software cross-platform compatible? | | |                                                                                          
-| Does your software adhere to appropriate accessibility conventions or standards? | | |                                                                                          
-| Does your documentation adhere to appropriate accessibility conventions or standards | | |                                                                                          
-| Is your source code stored in a repository under revision control? | | |                                                                                          
-| Is each source code release a snapshot of repository? | | |                                                                                          
-| Are releases tagged in the repository? | | |                                                                                         
-| Is there a branch of the repository that is always stable? | | |                                                                                          
-| Do you back-up your repository? | | |                                                                                          
-| Do you provide publicly-available instructions for building your software from the source code? | | |                                                                                          
-| Can you build, or package your software using an automated tool? | | |                                                                                          
-| Do you provide publicly-available instructions for deploying your software? | | |                                                                                          
-| Does your documentation list all third-party dependencies? | | |                                                                                          
-| Does your documentation list the version number for all third-party dependencies? | | |                                                                                          
-| Does your software list the web address, and licences for all third-party dependencies and say whether the dependencies are mandatory or optional? | | |
-| Can you download dependencies using a dependency management tool or package manager | | |                                                                                          
-| Do you have tests that can be run after your software has been built or deployed to show whether the build or deployment has been successful | | |
-| Do you have an automated test suite for your software | | |
-| Do you have a framework to periodically run your tests on the latest version of the source code | | |
-| Do you use continuous integration, automatically running tests whenever changes are made to your source code | | |
-| Are you test results publicly visible? | | |
-| Are all manually-run tests documented | | |
-| Does your project have resources that are regularly updated with information about your software | | |
-| Does your website state how many projects and users are associated with your project | | |
-| Do you provide success stories on your website? | | |
-| Do you list your important partners and collaborators on your website? | | |
-| Do you list your project's publications on your website or link to a resource where these are available? | | |
-| Do you list third-party publications that refer to your software on your website or link to a resource where these are available? | | |
-| Can users subscribe to notifications to changes to your source code repository? | | |
-| If your software is developed as an open source project, do you have a governance model? | | |
-| Do you accept contributions from people who are not part of your project? | | |
-| Do you have a contributions policy? | | |
-| Is your contributions' policy publicly available? | | |
-| Do contributors keep the copyright/IP of their contributions? | 0 | None |
+| Is your software's architecture and design modular? | 3 | Issues and features are split up |
+| Does your software use an accepted coding standard or convention? | 3 | Used style checker |
+| Does your software allow data to be imported and exported using open data formats? | 3 | Import csvs from data folder |                                                                                        
+| Does your software allow communications using open communications protocols? | 3 | The bot uses HTTP through Discord |                                                                                    
+| Is your software cross-platform compatible? | 3 | Discord bot works across platforms |                                                                                          
+| Does your software adhere to appropriate accessibility conventions or standards? | 3 |  Check project structure, and other Github tabs |                                                                                          
+| Does your documentation adhere to appropriate accessibility conventions or standards | 3 | Check documentation |                                                                                          
+| Is your source code stored in a repository under revision control? | 3 | On Github |                                                                                          
+| Is each source code release a snapshot of repository? | 3 | Check Releases |                                                                                          
+| Are releases tagged in the repository? | 3 | Releases are tagged |                                                                                         
+| Is there a branch of the repository that is always stable? | 3 | Main branch always stable |                                                                                          
+| Do you back-up your repository? | 3 | On Github and cloned on our machines |                                                                                          
+| Do you provide publicly-available instructions for building your software from the source code? | 3 | INSTALL.md |                                                                                          
+| Can you build, or package your software using an automated tool? | 3 | Using Node to package |                                                                                          
+| Do you provide publicly-available instructions for deploying your software? | 3 | In INSTALL.md |                                                                                          
+| Does your documentation list all third-party dependencies? | 3 | In INSTALL.md and package.json |                                                                                          
+| Does your documentation list the version number for all third-party dependencies? | 3 | In INSTALL.md and package.json |                                                                                          
+| Does your software list the web address, and licenses for all third-party dependencies and say whether the dependencies are mandatory or optional? | 3 | See INSTALL.md |
+| Can you download dependencies using a dependency management tool or package manager | 3 | Node |                                                                                          
+| Do you have tests that can be run after your software has been built or deployed to show whether the build or deployment has been successful | 3 | Tests folder, test passing badge |
+| Do you have an automated test suite for your software | 3 | Github actions |
+| Do you have a framework to periodically run your tests on the latest version of the source code | 3 | Github actions |
+| Do you use continuous integration, automatically running tests whenever changes are made to your source code | 3 | Github actions |
+| Are your test results publicly visible? | 3 | In Github actions |
+| Are all manually-run tests documented | 2 | Black box tests in test folder |
+| Does your project have resources that are regularly updated with information about your software | 3 | Documentation/Releases |
+| Does your website state how many projects and users are associated with your project | 3| On README |
+| Do you provide success stories on your website? | 2 | Bot still in progress |
+| Do you list your important partners and collaborators on your website? | 3 | On README.md |
+| Do you list your project's publications on your website or link to a resource where these are available? | 3 | In documentation |
+| Do you list third-party publications that refer to your software on your website or link to a resource where these are available? | 3 | See INSTALL.md |
+| Can users subscribe to notifications to changes to your source code repository? | 3 | Watch option in Github |
+| If your software is developed as an open source project, do you have a governance model? | 3 | Use Github branching |
+| Do you accept contributions from people who are not part of your project? | 3 | Contribution.md |
+| Do you have a contributions policy? | 3 | Contribution.md file |
+| Is your contributions' policy publicly available? | 3 | Contribution.md file |
+| Do contributors keep the copyright/IP of their contributions? | 3 | Using Apache license |
 | Does your website and documentation clearly state the copyright owners of your software and documentation? | 3 | Included in license |
 | Does each of your source code files include a copyright statement? | 0 | None |
 | Does your website and documentation clearly state the license of your software? | 3 | License file |
