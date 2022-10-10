@@ -90,10 +90,10 @@
 | Do you accept contributions from people who are not part of your project? | | |
 | Do you have a contributions policy? | | |
 | Is your contributions' policy publicly available? | | |
-| Do contributors keep the copyright/IP of their contributions? | | |
-| Does your website and documentation clearly state the copyright owners of your software and documentation? | | |
-| Does each of your source code files include a copyright statement? | | |
-| Does your website and documentation clearly state the license of your software? | | |
+| Do contributors keep the copyright/IP of their contributions? | 0 | None |
+| Does your website and documentation clearly state the copyright owners of your software and documentation? | 3 | Included in license |
+| Does each of your source code files include a copyright statement? | 0 | None |
+| Does your website and documentation clearly state the license of your software? | 3 | License file |
 | Is your software released under an open source license? | 3 | Under Github |
 | Is your software released under an OSI-approved open-source license? | 3 | Under Github |
 | Does each of your source code files include a license header? | 0 |  No |
