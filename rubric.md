@@ -91,12 +91,12 @@
 | Is your contributions' policy publicly available? | 3 | Contribution.md file |
 | Do contributors keep the copyright/IP of their contributions? | 3 | Using Apache license |
 | Does your website and documentation clearly state the copyright owners of your software and documentation? | 3 | Included in license |
-| Does each of your source code files include a copyright statement? | 0 | None |
+| Does each of your source code files include a copyright statement? | 3 | Yes |
 | Does your website and documentation clearly state the license of your software? | 3 | License file |
 | Is your software released under an open source license? | 3 | Under Github |
 | Is your software released under an OSI-approved open-source license? | 3 | Under Github |
-| Does each of your source code files include a license header? | 0 |  No |
+| Does each of your source code files include a license header? | 3 |  Yes |
 | Do you have a recommended citation for your software? | 3 | CITATION.cff file |
 | Does your website or documentation include a project roadmap? | 3 | Yes in the projects tab |
 | Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | 3 | Not a funded project |
-| Do you make timely announcements of the deprecation of components, APIs, etc.? | | |
+| Do you make timely announcements of the deprecation of components, APIs, etc.? | 2 | Part of release notes |
