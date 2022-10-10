@@ -94,10 +94,10 @@
 | Does your website and documentation clearly state the copyright owners of your software and documentation? | | |
 | Does each of your source code files include a copyright statement? | | |
 | Does your website and documentation clearly state the license of your software? | | |
-| Is your software released under an open source license? | | |
-| Is your software released under an OSI-approved open-source license? | | |
-| Does each of your source code files include a license header? | | |
-| Do you have a recommended citation for your software? | | |
-| Does your website or documentation include a project roadmap? | | |
-| Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | | |
+| Is your software released under an open source license? | 3 | Under Github |
+| Is your software released under an OSI-approved open-source license? | 3 | Under Github |
+| Does each of your source code files include a license header? | 0 |  No |
+| Do you have a recommended citation for your software? | 3 | CITATION.cff file |
+| Does your website or documentation include a project roadmap? | 3 | Yes in the projects tab |
+| Does your website or documentation describe how your project is funded, and the period over which funding is guaranteed? | 0 | Not a funded project |
 | Do you make timely announcements of the deprecation of components, APIs, etc.? | | |
